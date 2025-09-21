@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Delicious burgers, pizzas, and fried chicken at great prices. Order now for exclusive offers!">
+    <meta name="keywords" content="burger, pizza, fried chicken, food delivery, restaurant">
+    <title>Burger Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" type="image/png" href="./img/favicon.png" alt="Burger Website Favicon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Home Section -->
+    <div class="home-section">
+        <nav class="navbar navbar-expand-lg" id="navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#" id="logo"><img src="./img/logo.png" width="70px" alt="Burger Website Logo">BUR<span>GER</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation menu">
+                    <span><i class="fa-solid fa-bars"></i></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#" id="first-child">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Burger</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Other
+                            </a>
+                            <ul class="dropdown-menu" style="background-color: #ffc800;">
+                                <li><a class="dropdown-item" href="#">Pizza</a></li>
+                                <li><a class="dropdown-item" href="#">Fries</a></li>
+                                <li><a class="dropdown-item" href="#">Fried Chicken</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact Us</a>
+                        </li>
+                    </ul>
+                    <div class="icons">
+                        <i class="fa-regular fa-user" aria-label="User Profile"></i>
+                        <i class="fa-solid fa-cart-shopping" aria-label="Shopping Cart"></i>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- Home Content -->
+        <section class="home">
+            <div class="content">
+                <h1>Super Delicious<br><span>Burger</span></h1>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur, nobis!</p>
+                <button id="btn" type="button" aria-label="Order a burger for $100.50">Order Now</button>
+            </div>
+            <div class="img">
+                <img src="./img/home_section.png" alt="Delicious Burger">
+            </div>
+        </section>
+    </div>
+
+    <!-- Top Icons -->
+    <div class="container" id="top-icons">
+        <h1>OFFERS</h1>
+        <div class="row">
+            <div class="col-md-3 py-3 py-md-0">
+                <i><img src="./img/off_1.png" alt="Burger 50% Off Offer"></i>
+                <h3>Burger 50% off</h3>
+            </div>
+            <div class="col-md-3 py-3 py-md-0">
+                <i><img src="./img/off_2.PNG" alt="Free Delivery Offer"></i>
+                <h3>Free Delivery</h3>
+            </div>
+            <div class="col-md-3 py-3 py-md-0">
+                <i><img src="./img/off_3.png" alt="Burger with Free Fries Offer"></i>
+                <h3>Burger free fries</h3>
+            </div>
+            <div class="col-md-3 py-3 py-md-0">
+                <i><img src="./img/off_4.PNG" alt="Burger with Free Cold Drink Offer"></i>
+                <h3>Burger with free coldrink</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cards -->
+    <div class="container" id="cards">
+        <div class="row">
+            <div class="col-md-6 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/card_1.jpg" alt="Hamburger" height="450px" width="100%" style="object-fit: cover;">
+                    <div class="card-img-overlay">
+                        <h3>HamBurger</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <button id="rn" type="button" aria-label="Order Hamburger">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/card_2.jpg" alt="Pizza" height="450px" width="100%" style="object-fit: cover;">
+                    <div class="card-img-overlay">
+                        <h3>Pizza</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <button id="rn" type="button" aria-label="Order Pizza">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row" style="margin-top: 20px;">
+            <div class="col-md-4 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/card_3.PNG" alt="Italian Pizza" height="250px" width="100%" style="object-fit: cover;">
+                    <div class="card-img-overlay">
+                        <h3>Italian Pizza</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <button id="rn" type="button" aria-label="Order Italian Pizza">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/card_4.jpg" alt="Fried Chicken" height="250px" width="100%" style="object-fit: cover;">
+                    <div class="card-img-overlay">
+                        <h3>Fried Chicken</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <button id="rn" type="button" aria-label="Order Fried Chicken">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/card_5.jpg" alt="Cheese Burger" height="250px" width="100%" style="object-fit: cover;">
+                    <div class="card-img-overlay">
+                        <h3>Cheese Burger</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <button id="rn" type="button" aria-label="Order Cheese Burger">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Burger Section 1 -->
+    <div class="container" id="burger">
+        <h1>Delicious Burger</h1>
+        <div class="row" style="margin-top: 30px;">
+            <div class="col-md-3 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/b_1.png" alt="Tasty Burger" height="200px" width="100%" style="object-fit: cover;">
+                    <div class="card-body">
+                        <h3>Tasty Burger</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <h5>$10.50 <span><i class="fa-solid fa-basket-shopping"></i></span></h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/b_2.png" alt="Tomato Burger" height="200px" width="100%" style="object-fit: cover;">
+                    <div class="card-body">
+                        <h3>Tomato Burger</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <h5>$9.50 <span><i class="fa-solid fa-basket-shopping"></i></span></h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/b_3.png" alt="Cheese Burger" height="200px" width="100%" style="object-fit: cover;">
+                    <div class="card-body">
+                        <h3>Cheese Burger</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <h5>$11.50 <span><i class="fa-solid fa-basket-shopping"></i></span></h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/b_4.png" alt="Beef Burger" height="200px" width="100%" style="object-fit: cover;">
+                    <div class="card-body">
+                        <h3>Beef Burger</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <h5>$12.50 <span><i class="fa-solid fa-basket-shopping"></i></span></h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row" style="margin-top: 30px;">
+            <div class="col-md-3 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/b_5.png" alt="Classic Burger" height="200px" width="100%" style="object-fit: cover;">
+                    <div class="card-body">
+                        <h3>Classic Burger</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <h5>$9.50 <span><i class="fa-solid fa-basket-shopping"></i></span></h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/b_6.png" alt="Tasty Burger" height="200px" width="100%" style="object-fit: cover;">
+                    <div class="card-body">
+                        <h3>Tasty Burger</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <h5>$7.50 <span><i class="fa-solid fa-basket-shopping"></i></span></h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/b_7.png" alt="Onion Burger" height="200px" width="100%" style="object-fit: cover;">
+                    <div class="card-body">
+                        <h3>Onion Burger</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <h5>$6.50 <span><i class="fa-solid fa-basket-shopping"></i></span></h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/b_8.png" alt="Best Burger" height="200px" width="100%" style="object-fit: cover; ">
+                    <div class="card-body">
+                        <h3>Best Burger</h3>
+                        <p>Lorem ipsum dolor sit amet.</p>
+                        <h5>$15.50 <span><i class="fa-solid fa-basket-shopping"></i></span></h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner -->
+    <div class="banner">
+        <h3>Other Product</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo, quos!</p>
+        <button id="btnorder" type="button" aria-label="Order Other Products">Order Now</button>
+    </div>
+
+    <!-- Top Cards -->
+    <div class="container" id="top-cards">
+        <div class="row">
+            <div class="col-md-4 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/b_6.png" alt="Tasty Burger" height="280px" width="100%" style="object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-md-4 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/home_section.png" alt="Delicious Burger" height="280px" width="100%" style="object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-md-4 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/fried_chicken.png" alt="Fried Chicken" height="280px" width="100%" style="object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Burger Section 2 -->
+       <!------burger------>
+        <div class="container" id="burger">
+          <div class="row" style="margin-top: 30px;">
+            <div class="col-md-3 py-3 py-md-0">
+              <div class="card">
+               <img src="./img/b_1.png" alt="" height="200px" width="100%" style="object-fit: cover;">
+               <div class="card-body">
+                <h3>Tasty Burger</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <h5>$10.50 <span><i class="fa-solid fa-basket-shopping"></i></span></h5>
+               </div>
+              </div>
+            </div>
+            <div class="col-md-3 py-3 py-md-0">
+              <div class="card">
+               <img src="./img/b_2.png" alt="" height="200px" width="100%" style="object-fit: cover;">
+               <div class="card-body">
+                <h3>Tomato Burger</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <h5>$9.50 <span><i class="fa-solid fa-basket-shopping"></i></span></h5>
+               </div>
+              </div>
+            </div>
+            <div class="col-md-3 py-3 py-md-0">
+              <div class="card">
+               <img src="./img/pizza.png" alt="" height="200px" width="100%" style="object-fit: cover;">
+               <div class="card-body">
+                <h3>Italian Pizza</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <h5>$11.50 <span><i class="fa-solid fa-basket-shopping"></i></span></h5>
+               </div>
+              </div>
+            </div>
+            <div class="col-md-3 py-3 py-md-0">
+              <div class="card">
+               <img src="./img/fried_chicken.png" alt="" height="200px" width="100%" style="object-fit: cover;">
+               <div class="card-body">
+                <h3>Fried Chicken</h3>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <h5>$12.50 <span><i class="fa-solid fa-basket-shopping"></i></span></h5>
+               </div>
+              </div>
+            </div>
+          </div>
+        </div>
+       <!------burger------>
+    <!-- About -->
+    <div class="container" id="about">
+        <h1>About</h1>
+        <div class="row">
+            <div class="col-md-6 py-3 py-md-0">
+                <div class="card">
+                    <img src="./img/12bb-removebg-preview.png" alt="About Burger Image" width="100%" style="object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-md-6 py-3 py-md-0">
+                <h2>Delicious Burger</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi rerum, provident explicabo ea minus placeat atque eius quasi architecto temporibus quo minima blanditiis suscipit praesentium corporis recusandae soluta totam voluptates, ex aliquid animi natus? Ipsum consequatur fugit maxime sed enim.
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi rerum, provident explicabo ea minus placeat atque eius quasi architecto temporibus quo minima blanditiis suscipit praesentium corporis recusandae soluta totam voluptates, ex aliquid animi natus? Ipsum consequatur fugit maxime sed enim.
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi rerum, provident explicabo ea minus placeat atque eius quasi architecto temporibus quo minima blanditiis suscipit praesentium corporis recusandae soluta totam voluptates, ex aliquid animi natus? Ipsum consequatur fugit maxime sed enim.
+                </p>
+                <div id="readmorebtn">
+                    <button type="button" aria-label="Read more about us">Read More...</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="container" style="margin-top: 50px;">
+        <h2 id="h2">CONTACT</h2>
+    </div>
+    <div class="container" id="contact">
+        <div class="row">
+            <div class="col-md-6 py-3 py-md-0">
+                <h3>CONTACT</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem, assumenda.</p>
+                <form action="/submit-contact" method="post">
+                    <input type="text" name="name" placeholder="Name" required><br>
+                    <input type="email" name="email" placeholder="Email" required><br>
+                    <input type="tel" name="phone" placeholder="Phone"><br>
+                    <button id="btnmessage" type="submit" aria-label="Send contact message">Send</button>
+                </form>
+            </div>
+            <div class="col-md-6 py-3 py-md-0">
+                <h3>INFO</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iure, eveniet?</p>
+                <i class="fas fa-phone"><span>+000000000000000</span></i><br>
+                <i class="fa-solid fa-envelope"><span>Angelmaryam@gmail.com</span></i><br>
+                <i class="fa-solid fa-location-dot"><span>Pakistan Sindh Karachi</span></i><br>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer" style="margin-top: 50px;">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 footer-contact">
+                        <a class="navbar-brand" href="#" id="logo1"><img src="./img/logo.png" width="70px" alt="Burger Website Logo">Burger</a>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati, ducimus.</p><br>
+                        <p>
+                            Karachi <br><br>
+                            Sindh <br><br>
+                            Pakistan <br><br>
+                        </p>
+                        <strong><i class="fa-solid fa-phone"></i>Phone: <strong>+0000000000000</strong></strong><br>
+                        <strong><i class="fa-solid fa-envelope"></i>Email: <strong>Angelmaryam@gmail.com</strong></strong><br>
+                    </div>
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Useful Links</h4>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Contact</a></li>
+                            <li><a href="#">Services</a></li>
+                            <li><a href="#">Privacy policy</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Our Services</h4>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. At, tenetur.</p>
+                        <ul>
+                            <li><a href="#">Pizza</a></li>
+                            <li><a href="#">Fried Chicken</a></li>
+                            <li><a href="#">Fries</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Our Social Links</h4>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Recusandae, sunt!</p>
+                        <div class="social-links mt-3">
+                            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#" aria-label="Google Plus"><i class="fa-brands fa-google-plus"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="container py-4">
+            <div class="copyright">
+                &copy; Copyright <strong>Burger</strong>. All Rights Reserved
+            </div>
+            <div class="credits">
+                Designed By <a href="#">MM</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="arrow" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+    <script>
+        document.querySelector('.arrow').addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
